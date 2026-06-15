@@ -1,2 +1,2 @@
 # myapp
-ecommerce_app
+student portal
